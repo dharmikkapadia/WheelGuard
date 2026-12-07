@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WheelGuard: Fix a Mouse Scroll Wheel That Jumps Up or Scrolls the Wrong Way (Windows)</title>
+<meta name="description" content="Mouse scroll wheel jumping up when you scroll down? WheelGuard is a free Windows 10/11 tray app that blocks the ghost scroll clicks a worn or flaky mouse wheel sends, so pages stop jumping back.">
+<link rel="canonical" href="https://dharmikkapadia.github.io/WheelGuard/">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="WheelGuard: stop your mouse scroll wheel jumping the wrong way">
+<meta property="og:description" content="Free Windows tray app that blocks ghost scroll clicks from worn or flaky mice.">
+<meta property="og:url" content="https://dharmikkapadia.github.io/WheelGuard/">
+<meta property="og:image" content="https://dharmikkapadia.github.io/WheelGuard/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WheelGuard: stop your mouse scroll wheel jumping the wrong way">
+<meta name="twitter:description" content="Free Windows tray app that blocks ghost scroll clicks from worn or flaky mice.">
+<meta name="twitter:image" content="https://dharmikkapadia.github.io/WheelGuard/social-card.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "WheelGuard",
+  "softwareVersion": "1.0",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Blocks ghost scroll-wheel clicks from worn or flaky mice, so the page stops jumping the wrong way while you scroll.",
+  "downloadUrl": "https://github.com/dharmikkapadia/WheelGuard/releases/latest/download/WheelGuard.exe",
+  "url": "https://dharmikkapadia.github.io/WheelGuard/",
+  "image": "https://dharmikkapadia.github.io/WheelGuard/social-card.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does my mouse scroll wheel jump up when I scroll down?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The wheel's rotary encoder is worn, dirty, or (on a wireless mouse) short of battery power. Its contacts bounce, and a bounce in the wrong order is read as a click in the opposite direction: a ghost click that makes the page jump back." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I fix a jumping scroll wheel without buying a new mouse?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Often, yes. Try fresh batteries and compressed air in the wheel first. If it still jumps, WheelGuard filters the ghost clicks in software on Windows 10 and 11, so the mouse stays usable." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does WheelGuard stop me from changing scroll direction?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. A real reversal of two or more clicks, or any reversal after a short pause, goes through normally. Only a single opposite click squeezed between clicks in your scrolling direction is treated as a ghost and dropped." }
+    }
+  ]
+}
+</script>
+<style>
+  :root { --ink:#212529; --muted:#5f6670; --bg:#f6f7fa; --green:#1f8f3a; --line:#d6dae0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2.4rem; line-height:1.15; margin:0 0 12px; }
+  h2 { font-size: 1.45rem; margin: 48px 0 12px; }
+  h3 { font-size: 1.1rem; margin: 24px 0 4px; }
+  p, li { color: var(--ink); }
+  .lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 24px; }
+  .btn { display:inline-block; background:var(--green); color:#fff; text-decoration:none; font-weight:600;
+         padding:12px 22px; border-radius:8px; margin-right:12px; }
+  .btn.alt { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .meta { color:var(--muted); font-size:.92rem; margin-top:10px; }
+  img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  figcaption { color:var(--muted); font-size:.92rem; margin-top:6px; }
+  figure { margin: 28px 0; }
+  code { background:#eceef2; padding:1px 5px; border-radius:4px; font-size:.92em; }
+  footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:56px; padding-top:16px; }
+  a { color:#1f5fd1; }
+</style>
+</head>
+<body>
+<main>
+  <h1>WheelGuard: stop your mouse scroll wheel jumping the wrong way</h1>
+  <p class="lead">You scroll down and the page jumps back up. WheelGuard is a small, free Windows tray app
+    that blocks the <strong>ghost scroll clicks</strong> a worn or flaky mouse wheel sends, while your real
+    scrolling goes through as normal.</p>
+  <a class="btn" href="https://github.com/dharmikkapadia/WheelGuard/releases/latest/download/WheelGuard.exe">Download WheelGuard.exe</a>
+  <a class="btn alt" href="https://github.com/dharmikkapadia/WheelGuard">View on GitHub</a>
+  <p class="meta">Version 1.0 · Windows 10 and 11 · Single 29 KB file, no installer · No internet access, collects nothing</p>
+
+  <figure>
+    <img src="before-after.gif" width="760" height="470"
+         alt="Side-by-side animation: without WheelGuard, ghost clicks make the page jump back up while scrolling down; with WheelGuard, the ghost clicks are blocked and the page scrolls smoothly">
+    <figcaption>The same scrolling on both sides. Without WheelGuard, each ghost click drags the page back up.</figcaption>
+  </figure>
+
+  <h2>Symptoms of a failing scroll wheel</h2>
+  <ul>
+    <li>The page <strong>jumps up when you scroll down</strong> (or down when you scroll up).</li>
+    <li>Scrolling stutters or stops for a moment, worse the faster you scroll.</li>
+    <li>Ctrl+wheel zoom, spin boxes and timelines flick back and forth.</li>
+    <li>It started on an older mouse, or on a wireless mouse with a low battery.</li>
+  </ul>
+
+  <h2>Why it happens</h2>
+  <p>A mouse wheel reports movement through a rotary encoder: two contacts that switch in a set order as the
+    wheel turns. When the encoder wears out, gets dusty, or a wireless mouse runs low on power, the contacts
+    bounce. A bounce in the wrong order is read as a click the other way. Windows has no setting to filter
+    this out, which is what WheelGuard does.</p>
+
+  <h2>How WheelGuard tells ghost clicks from real ones</h2>
+  <ol>
+    <li>A click in the direction you're already scrolling always goes through.</li>
+    <li>A click in the opposite direction, within the <em>reverse window</em> (1 second by default) of your
+      last click, is held back for a moment. If the next click goes back the original way, it was a ghost and
+      is dropped. If the next click goes the new way too, you really reversed, and both clicks go through.</li>
+    <li>After a pause longer than the reverse window, any direction goes through at once.</li>
+  </ol>
+  <figure>
+    <img src="how-it-works.gif" width="780" height="330"
+         alt="Timeline animation of three cases: a ghost click being dropped, a real change of direction passing through, and a reversal after a pause passing through">
+  </figure>
+
+  <h2>Get started</h2>
+  <ol>
+    <li><a href="https://github.com/dharmikkapadia/WheelGuard/releases/latest/download/WheelGuard.exe">Download WheelGuard.exe</a>
+      and put it somewhere permanent, such as <code>%LOCALAPPDATA%\WheelGuard\</code>.</li>
+    <li>Double-click it. A green mouse icon appears in the tray; filtering is on and it starts with Windows.</li>
+    <li>Right-click the icon, choose <strong>Tune for my mouse...</strong> and follow the 35-second test.
+      WheelGuard measures how often your wheel misfires and recommends settings.</li>
+  </ol>
+  <p>If SmartScreen warns about an unrecognised app, click <strong>More info &gt; Run anyway</strong>.
+    WheelGuard isn't code-signed.</p>
+
+  <h2>FAQ</h2>
+  <h3>Can I fix a jumping scroll wheel without a new mouse?</h3>
+  <p>Often. Try fresh batteries and a blast of compressed air into the wheel first. If it still jumps,
+    WheelGuard keeps the mouse usable. If its tuning test says <strong>Failing</strong>, plan for a new mouse.</p>
+  <h3>Will it stop me changing scroll direction?</h3>
+  <p>No. Reversing by two or more clicks, or after a short pause, works normally. Only a single opposite
+    click inside the reverse window is ignored.</p>
+  <h3>Does it work with touchpads or smooth-scrolling mice?</h3>
+  <p>It only filters whole, notched wheel clicks. Touchpads, smooth-scrolling mice and sideways scrolling
+    pass through untouched.</p>
+
+  <footer>
+    WheelGuard 1.0 · <a href="https://github.com/dharmikkapadia/WheelGuard">Source and full documentation on GitHub</a>
+  </footer>
+</main>
+</body>
+</html>

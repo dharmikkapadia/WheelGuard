@@ -297,6 +297,41 @@ def how_it_works():
     save(frames, "how-it-works.gif", holds)
 
 
+# --------------------------------------------------------------------------
+# 3. social-card.png: 1200x630 preview image for link shares and search
+# --------------------------------------------------------------------------
+
+def social_card():
+    W, H = 1200, 630
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, 14], fill=GREEN)
+    d.text((80, 90), "WheelGuard", font=font(84, bold=True), fill=INK)
+    d.text((80, 200), "Stop your mouse scroll wheel", font=font(44), fill=INK)
+    d.text((80, 256), "from jumping the wrong way.", font=font(44), fill=INK)
+    d.text((80, 350), "Free Windows 10/11 tray app that blocks ghost", font=font(28), fill=MUTED)
+    d.text((80, 390), "scroll clicks from worn or flaky mice.", font=font(28), fill=MUTED)
+    seq = "DDDgDDgDD"
+    for k, c in enumerate(seq):
+        cx, cy = 110 + k * 58, 500
+        if c == "D":
+            d.ellipse([cx - 24, cy - 24, cx + 24, cy + 24], fill=(225, 233, 250))
+            arrow(d, cx, cy, 30, False, BLUE)
+        else:
+            d.ellipse([cx - 24, cy - 24, cx + 24, cy + 24], fill=(235, 236, 239))
+            arrow(d, cx, cy, 30, True, (190, 194, 200))
+            cross(d, cx, cy, 18, RED, 5)
+    # Mouse outline
+    mx, my = 930, 150
+    d.rounded_rectangle([mx, my, mx + 190, my + 330], 95, outline=INK, width=8, fill="white")
+    d.line([mx + 95, my, mx + 95, my + 130], fill=INK, width=6)
+    d.rounded_rectangle([mx + 80, my + 45, mx + 110, my + 105], 15, fill=GREEN)
+    path = os.path.join(HERE, "social-card.png")
+    img.save(path, optimize=True)
+    print("wrote", path)
+
+
 if __name__ == "__main__":
     before_after()
     how_it_works()
+    social_card()

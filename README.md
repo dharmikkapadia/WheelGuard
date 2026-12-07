@@ -1,6 +1,12 @@
-# WheelGuard
+# WheelGuard: fix a mouse scroll wheel that jumps or scrolls the wrong way (Windows)
 
 **Stops a worn or flaky mouse scroll wheel from jumping the wrong way.**
+
+**[⬇ Download WheelGuard.exe](https://github.com/dharmikkapadia/WheelGuard/releases/latest/download/WheelGuard.exe)**
+· [Website](https://dharmikkapadia.github.io/WheelGuard/) · Windows 10 / 11 · single 29 KB file, no installer
+
+*Mouse wheel scrolling up when you scroll down? Scroll wheel jumping back, skipping or
+stuttering?* That's ghost scrolling, and WheelGuard fixes it in software.
 
 You scroll down, and the page jitters back up. You scroll through a long document and it
 keeps snapping back a line or two. If that sounds familiar, your mouse wheel is sending
